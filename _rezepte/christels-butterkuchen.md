@@ -3,9 +3,9 @@ name: Christels Butterkuchen
 tags:
   - Kuchen
 zutaten:
-  - 1 Becher  Schmand
-  - 1 kleine Kaffeetasse  Zucker
-  - 2 kleine Kaffeetasse  Mehl
+  - 200g  Schmand
+  - 100g  Zucker
+  - 200g  Mehl
   - 1 Päckchen  Backpulver
   - 1 Päckchen  Vanillezucker
   - 2  Eier
