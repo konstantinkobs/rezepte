@@ -15,7 +15,7 @@ weitere_zutaten:
   zutaten:
     - 100–125g  Butter
     - 2 EL  Milch
-    - 1 kleine Kaffeetasse  Zucker
+    - 100g  Zucker
     - 200g  Mandelblättchen
 ---
 
